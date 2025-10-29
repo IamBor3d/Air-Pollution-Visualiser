@@ -1,0 +1,6 @@
+.idea/misc.xml
+*.class
+*.xml
+.idea/libraries/ControlsFX.xml
+out/
+.idea/

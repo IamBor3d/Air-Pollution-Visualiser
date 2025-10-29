@@ -1,0 +1,42 @@
+#mapTools{
+    -fx-spacing: 10;
+    -fx-padding: 10;
+}
+
+#key{
+    -fx-spacing: 10;
+    -fx-padding: 10;
+}
+.advancementButton {
+    -fx-fill: white;
+    -fx-padding: 10;
+    -fx-spacing: 10;
+    -fx-alignment: center;
+}
+
+/* Small black circle for the data point */
+.data-circle {
+    -fx-fill: black;
+}
+
+/* Label (hidden by default, appears on hover) */
+.data-label {
+    -fx-background-color: white;
+    -fx-text-fill: black;
+    -fx-padding: 3px;
+    -fx-border-color: black;
+    -fx-border-radius: 3px;
+    -fx-background-radius: 3px;
+    -fx-font-size: 12px;
+    -fx-visible: false; /* Use -fx-visible instead of -fx-visibility */
+}
+
+/* Show label when hovering over data point */
+.data-point:hover .data-label {
+    -fx-visible: true; /* Use -fx-visible instead of -fx-visibility */
+}
+
+.controls {
+    -fx-padding: 10px;
+    -fx-font-size: 12px;
+}
